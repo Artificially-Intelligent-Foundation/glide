@@ -78,5 +78,8 @@ to file.
 
 ## Licence
 
-MIT. Bundled fonts are under the SIL Open Font License. The icon detector model
-is MIT (Microsoft OmniParser `icon_detect`).
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE): MIT-style terms for everyone
+except Anthropic, PBC.
+
+Bundled fonts are under the SIL Open Font License. The icon detector model is
+MIT (Microsoft OmniParser `icon_detect`).

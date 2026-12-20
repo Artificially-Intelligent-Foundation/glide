@@ -64,7 +64,7 @@ cat > "${CONTENTS}/Info.plist" <<PLIST
   <key>NSHighResolutionCapable</key><true/>
   <key>LSUIElement</key><false/>
   <key>NSMicrophoneUsageDescription</key><string>Glide listens so you can talk to it.</string>
-  <key>NSHumanReadableCopyright</key><string>MIT</string>
+  <key>NSHumanReadableCopyright</key><string>MITNC-1.0</string>
 </dict>
 </plist>
 PLIST
