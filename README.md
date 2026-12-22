@@ -78,8 +78,7 @@ to file.
 
 ## Licence
 
-[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE): MIT-style terms for everyone
-except Anthropic, PBC.
+New license grants for original, owner-controlled material are under **MITNC Strict (Zenith Source-Available No-Claude License, v1.0)**. See [LICENSE](LICENSE). This is source-available, not open source. Prior grants and third-party licenses remain unaffected. Previous terms: [LICENSE-MITNC-1.0](LICENSE-MITNC-1.0).
 
 Bundled fonts are under the SIL Open Font License. The icon detector model is
 MIT (Microsoft OmniParser `icon_detect`).
